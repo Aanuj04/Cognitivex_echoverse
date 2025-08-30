@@ -1,0 +1,6 @@
+streamlit>=1.24
+python-dotenv>=1.0
+requests>=2.28
+pydub>=0.25        # optional but recommended for correct MP3 concatenation/mixing
+ibm-watson-machine-learning>=1.0.0
+ibm-cloud-sdk-core>=3.14.0
